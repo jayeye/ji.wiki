@@ -1,0 +1,21 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "ji-testing-vault-ec2",
+        "RoleId": "AROAIQXLOQKHJHWEPWDPG",
+        "Arn": "arn:aws:iam::351927927932:role/ji-testing-vault-ec2",
+        "CreateDate": "2018-07-21T01:34:27.263Z",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Action": "sts:AssumeRole",
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "ec2.amazonaws.com"
+                    }
+                }
+            ]
+        }
+    }
+}
