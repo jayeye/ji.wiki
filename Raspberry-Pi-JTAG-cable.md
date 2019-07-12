@@ -3,6 +3,7 @@ Reference: https://sysprogs.com/VisualKernel/tutorials/raspberry/jtagsetup/
 ## JTAG 20-pin Header
 
 From https://www.olimex.com/Products/ARM/JTAG/_resources/ARM-USB-TINY_and_TINY_H_manual.pdf
+<p style="color:red">abcd</p>
 
 
 | PIN# | Signal  | Pin #| Signal |
