@@ -23,25 +23,25 @@ pin 19 of the connector.
 
 ## Raspberry Pi GPIO Header
 
-| PIN# | Signal       | Signal       | Pin #|
-| ---: | :---         | :---         | ---: |
-|    1 | 3V3          | 5V           |    2 |
-|    3 | GPIO2/SDA    | 5V           |    4 |
-|    5 | GPIO3/SCL    | GND          |    6 |
-|    7 | GPIO4/GCLK0  | GPIO14/TxD   |    8 |
-|    9 | GND          | GPIO15/RxD   |   10 |
-|   11 | GPIO17       | GPIO18/PWM0  |   12 |
-|   13 | GPIO27       | GND          |   14 |
-|   15 | GPIO22       | GPIO23       |   16 |
-|   17 | 3V3          | GPIO24       |   18 |
-|   19 | GPIO10/MOSI0 | GND          |   20 |
-|   21 | GPIO9/MISO0  | GPIO25       |   22 |
-|   23 | GPIO11/SCLK0 | GPIO8/#CE0   |   24 |
-|   25 | GND          | GPIO7/#CE1   |   26 |
-|   27 | GPIO0/ID_SD  | GPIO1/ID_SC  |   28 |
-|   29 | GPIO5/GCLK1  | GND          |   30 |
-|   31 | GPIO6/GCLK2  | GPIO12/PWM0  |   32 |
-|   33 | GPIO13/PWM1  | GND          |   34 |
-|   35 | GPIO19/MISO1 | GPIO16       |   36 |
-|   37 | GPIO26       | GPIO20/MOSI1 |   38 |
-|   39 | GND          | GPIO21/SCLK1 |   40 |
+| PIN# | Signal         | Signal         | Pin #|
+| ---: | :---           | :---           | ---: |
+|    1 | 3V3            | 5V             |    2 |
+|    3 | GPIO2 _SDA_    | 5V             |    4 |
+|    5 | GPIO3 _SCL_    | GND            |    6 |
+|    7 | GPIO4 _GCLK0_  | GPIO14 _TxD_   |    8 |
+|    9 | GND            | GPIO15 _RxD_   |   10 |
+|   11 | GPIO17         | GPIO18 _PWM0_  |   12 |
+|   13 | GPIO27         | GND            |   14 |
+|   15 | GPIO22         | GPIO23         |   16 |
+|   17 | 3V3            | GPIO24         |   18 |
+|   19 | GPIO10 _MOSI0_ | GND            |   20 |
+|   21 | GPIO9 _MISO0_  | GPIO25         |   22 |
+|   23 | GPIO11 _SCLK0_ | GPIO8 _#CE0_   |   24 |
+|   25 | GND            | GPIO7 _#CE1_   |   26 |
+|   27 | GPIO0 _ID\_SD_ | GPIO1 _ID\_SC_ |   28 |
+|   29 | GPIO5 _GCLK1_  | GND            |   30 |
+|   31 | GPIO6 _GCLK2_  | GPIO12 _PWM0_  |   32 |
+|   33 | GPIO13 _PWM1_  | GND            |   34 |
+|   35 | GPIO19 _MISO1_ | GPIO16         |   36 |
+|   37 | GPIO26         | GPIO20 _MOSI1_ |   38 |
+|   39 | GND            | GPIO21 _SCLK1_ |   40 |
