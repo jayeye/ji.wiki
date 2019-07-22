@@ -1,6 +1,6 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) --><svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="60mm" height="30mm" viewBox="0 0 60 30" version="1.1" id="svg8" inkscape:version="0.92.3 (2405546, 2018-03-11)" sodipodi:docname="sma-layers.tar">
   <defs id="defs2"/>
-  <sodipodi:namedview id="base" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="2.8284271" inkscape:cx="18.580591" inkscape:cy="141.82893" inkscape:document-units="mm" inkscape:current-layer="g1842" showgrid="true" inkscape:window-width="3840" inkscape:window-height="2101" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1">
+  <sodipodi:namedview id="base" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="2.8284271" inkscape:cx="18.580591" inkscape:cy="141.82893" inkscape:document-units="mm" inkscape:current-layer="g1504" showgrid="true" inkscape:window-width="3840" inkscape:window-height="2101" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1">
     <inkscape:grid type="xygrid" id="grid815" units="mm" spacingx="1" spacingy="1"/>
   </sodipodi:namedview>
   <metadata id="metadata5">
@@ -12,7 +12,7 @@
       </cc:Work>
     </rdf:RDF>
   </metadata>
-  <svg:g style="display:none" inkscape:label="F-RPF" id="g1504" inkscape:groupmode="layer">
+  <svg:g style="display:inline" inkscape:label="F-RPF" id="g1504" inkscape:groupmode="layer">
     <svg:g transform="matrix(0,2.0000003,-2,0,295,-131.00002)" id="g1502" style="display:inline">
       <svg:path style="fill:#f1d612;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 69,122 v 1 L 68.000002,124 69,125 68.000002,126 69,127 68.000002,128 69,129 68.000002,130 69,131 v 1 h 1.000001 v -10 z" id="path1492" inkscape:connector-curvature="0"/>
       <svg:rect style="opacity:1;fill:#c0c0c0;fill-opacity:1;stroke:none;stroke-width:2.57029915;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="rect1494" width="3" height="5" x="70" y="127"/>
