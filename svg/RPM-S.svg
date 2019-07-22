@@ -1,6 +1,6 @@
-<!-- Created with Inkscape (http://www.inkscape.org/) --><svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="40mm" height="40mm" viewBox="0 0 40 40" version="1.1" id="svg8" inkscape:version="0.92.3 (2405546, 2018-03-11)" sodipodi:docname="sma-layers.tar">
+<!-- Created with Inkscape (http://www.inkscape.org/) --><svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="30mm" height="30mm" viewBox="0 0 30 30" version="1.1" id="svg8" inkscape:version="0.92.3 (2405546, 2018-03-11)" sodipodi:docname="sma-layers.tar">
   <defs id="defs2"/>
-  <sodipodi:namedview id="base" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="2.8284271" inkscape:cx="18.580591" inkscape:cy="155.97107" inkscape:document-units="mm" inkscape:current-layer="layer3" showgrid="true" inkscape:window-width="3840" inkscape:window-height="2101" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1">
+  <sodipodi:namedview id="base" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="2.8284271" inkscape:cx="18.580591" inkscape:cy="155.97107" inkscape:document-units="mm" inkscape:current-layer="layer2" showgrid="true" inkscape:window-width="3840" inkscape:window-height="2101" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1">
     <inkscape:grid type="xygrid" id="grid815" units="mm" spacingx="1" spacingy="1"/>
   </sodipodi:namedview>
   <metadata id="metadata5">
@@ -12,8 +12,8 @@
       </cc:Work>
     </rdf:RDF>
   </metadata>
-  <svg:g inkscape:groupmode="layer" id="layer5" inkscape:label="RPM" transform="translate(0,-40)">
-    <svg:g id="g1365" transform="matrix(0,-2,2,0,-288,180)">
+  <svg:g inkscape:groupmode="layer" id="layer5" inkscape:label="RPM-S" transform="translate(0,-50)" style="display:none">
+    <svg:g id="g1365" transform="matrix(0,-2,2,0,-293,185)">
       <svg:rect y="157" x="54" height="3.9921875" width="5" id="rect949-0-6-9" style="opacity:1;fill:#c0c0c0;fill-opacity:1;stroke:none;stroke-width:2.9650259;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
       <svg:path inkscape:connector-curvature="0" id="path874-0" d="m 64.999999,147 v 1 l -0.999998,1 0.999998,1 -0.999998,1 0.999998,1 -0.999998,1 0.999998,1 -0.999998,1 0.999998,1 v 1 H 66 v -10 z" style="fill:#f1d612;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"/>
       <svg:rect y="157" x="61" height="4" width="5" id="rect949-0-5" style="opacity:1;fill:#c0c0c0;fill-opacity:1;stroke:none;stroke-width:2.96792579;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
@@ -32,4 +32,4 @@
       <svg:rect y="152" x="57" height="5.0154386" width="2" id="rect949-0-5-8-9-9" style="opacity:1;fill:#c0c0c0;fill-opacity:1;stroke:none;stroke-width:2.10187793;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
     </svg:g>
   </svg:g>
-</svg>
+  </svg>
