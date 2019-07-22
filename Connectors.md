@@ -4,7 +4,7 @@
 
 |          |   M   |   F   | RP-M  | RP-F  |
 |   ---    |  ---  |  ---  |  ---  |  ---  |
-|   **M**  |![](svg/F-S.svg)![](svg/F-D.svg)|![](svg/RPM-S.svg)![](svg/RPM-D.svg)|![](svg/RPF-S.svg)![](svg/RPF-D.svg)||
+|   **M**  |![](svg/M-M.svg)|![](svg/M-F.svg)|![](svg/M-RPM.svg)|![](svg/M-RPF.svg)|
 |   **F**  | | | | |
 | **RP-M** | | | | |
 | **RP-F** | | | | |
