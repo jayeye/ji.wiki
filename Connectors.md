@@ -1,6 +1,7 @@
 # SMA
 [SMA](svg/sma-inkscape.svg)
 
+
 |                  |          |![](svg/M-D.svg)|![](svg/F-D.svg)|![](svg/RPM-D.svg)  |![](svg/RPF-D.svg)  |
 |                  |          |   M            |   F            | RP-M               | RP-F               |
 |   ---            |  ---     |  ---           |  ---           |  ---               | ---                |
