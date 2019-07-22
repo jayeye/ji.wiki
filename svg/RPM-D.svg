@@ -12,7 +12,7 @@
       </cc:Work>
     </rdf:RDF>
   </metadata>
-  <svg:g style="display:none" transform="translate(0,-50)" inkscape:label="RPM-D" id="g1187" inkscape:groupmode="layer">
+  <svg:g style="display:inline" transform="translate(0,-50)" inkscape:label="RPM-D" id="g1187" inkscape:groupmode="layer">
     <svg:g transform="matrix(0,2,-2,0,323,-55)" id="g1185">
       <svg:rect style="opacity:1;fill:#c0c0c0;fill-opacity:1;stroke:none;stroke-width:2.9650259;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="rect1155" width="5" height="3.9921875" x="54" y="157"/>
       <svg:path style="fill:#f1d612;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 64.999999,147 v 1 l -0.999998,1 0.999998,1 -0.999998,1 0.999998,1 -0.999998,1 0.999998,1 -0.999998,1 0.999998,1 v 1 H 66 v -10 z" id="path1157" inkscape:connector-curvature="0"/>
