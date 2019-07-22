@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="80mm" height="80mm" version="1.1" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+ <metadata>
+  <rdf:RDF>
+   <cc:Work rdf:about="">
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title/>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <g transform="translate(0,-217)">
+  <g transform="matrix(0 2 -2 0 274 113)">
+   <g transform="matrix(.5 0 0 1 29 0)" fill="#f1d612">
+    <rect x="60" y="126" width="1" height="6"/>
+    <rect x="63" y="126" width="1" height="6"/>
+    <rect x="61" y="131" width="2" height="1"/>
+   </g>
+   <path d="m64 132v-1l1-1-1-1 1-1-1-1 1-1-1-1 1-1-1-1v-1h-1v10z" fill="#f1d612"/>
+   <rect x="57" y="126" width="2" height="6" fill="#c0c0c0"/>
+   <rect x="61" y="126" width="2" height="6" fill="#c0c0c0"/>
+   <path d="m56 122v1l-1 1 1 1-1 1 1 1-1 1 1 1-1 1 1 1v1h1v-10z" fill="#f1d612"/>
+  </g>
+  <g transform="matrix(0 2 -2 0 314 87)">
+   <path d="m69 122v1l-1 1 1 1-1 1 1 1-1 1 1 1-1 1 1 1v1h1v-10z" fill="#f1d612"/>
+   <rect x="70" y="127" width="3" height="5" fill="#c0c0c0"/>
+   <rect x="73" y="127" width="3" height="5" fill="#c0c0c0"/>
+   <path d="m77 132v-1l1-1-1-1 1-1-1-1 1-1-1-1 1-1-1-1v-1h-1v10z" fill="#f1d612"/>
+   <rect x="72.5" y="122" width="1" height="10" fill="#f1d612"/>
+  </g>
+  <g transform="matrix(0 -2 2 0 -288 430.97)">
+   <rect x="74" y="153" width="6" height="5.0154" fill="#c0c0c0"/>
+   <rect x="71" y="157" width="6" height="3.9922" fill="#c0c0c0"/>
+   <path d="m82 147v1l-1 1 1 1-1 1 1 1-1 1 1 1-1 1 1 1v1h1v-10z" fill="#f1d612"/>
+   <rect x="77" y="156.98" width="6" height="4.0154" fill="#c0c0c0"/>
+   <g fill="#f1d612">
+    <path d="m72 157v-1l1-1-1-1 1-1-1-1 1-1-1-1 1-1-1-1v-1h-1v10z"/>
+    <rect x="70" y="148" width="1" height="9"/>
+    <rect x="83" y="148" width="1" height="9"/>
+    <rect x="71" y="148" width="1" height="13"/>
+    <rect x="82" y="148" width="1" height="13"/>
+    <rect x="76.5" y="147" width="1" height="14"/>
+   </g>
+  </g>
+  <text x="16.744413" y="261.88934" fill="#fe0000" font-family="'Noto Sans'" font-size="7.0556px" font-weight="bold" letter-spacing="0px" stroke-width=".52917" word-spacing="0px" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1.25" xml:space="preserve"><tspan x="16.744413" y="261.88934" fill="#fe0000" font-family="'Noto Sans'" font-size="7.0556px" font-weight="bold" stroke-width=".52917" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal">M</tspan></text>
+  <g transform="matrix(0,-2,2,0,-248,397)">
+   <rect x="54" y="157" width="5" height="3.9922" fill="#c0c0c0"/>
+   <path d="m65 147v1l-1 1 1 1-1 1 1 1-1 1 1 1-1 1 1 1v1h1v-10z" fill="#f1d612"/>
+   <rect x="61" y="157" width="5" height="4" fill="#c0c0c0"/>
+   <g fill="#f1d612">
+    <path d="m55 157v-1l1-1-1-1 1-1-1-1 1-1-1-1 1-1-1-1v-1h-1v10z"/>
+    <rect x="53" y="148" width="1" height="9"/>
+    <rect x="66" y="148" width="1" height="9"/>
+    <rect x="54" y="148" width="1" height="13"/>
+    <rect x="65" y="148" width="1" height="13"/>
+   </g>
+   <g transform="matrix(.5 0 0 1 29 26)" fill="#f1d612">
+    <rect x="60" y="126" width="1" height="6"/>
+    <rect x="63" y="126" width="1" height="6"/>
+    <rect x="61" y="131" width="2" height="1"/>
+   </g>
+   <rect x="59" y="158" width="2" height="3" fill="#f1d612"/>
+   <rect x="61" y="151.98" width="2" height="5.0154" fill="#c0c0c0"/>
+   <rect x="57" y="152" width="2" height="5.0154" fill="#c0c0c0"/>
+  </g>
+  <g fill="#fe0000" font-family="'Noto Sans'" font-size="7.0556px" font-weight="bold" letter-spacing="0px" stroke-width=".52917" word-spacing="0px">
+   <text x="51.941895" y="261.93912" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1.25" xml:space="preserve"><tspan x="51.941895" y="261.93912" fill="#fe0000" font-family="'Noto Sans'" font-size="7.0556px" font-weight="bold" stroke-width=".52917" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal">RP-M</tspan></text>
+   <text x="17.880495" y="249.68254" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1.25" xml:space="preserve"><tspan x="17.880495" y="249.68254" fill="#fe0000" font-family="'Noto Sans'" font-size="7.0556px" font-weight="bold" stroke-width=".52917" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal">F</tspan></text>
+   <text x="52.269722" y="249.76138" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1.25" xml:space="preserve"><tspan x="52.269722" y="249.76138" fill="#fe0000" font-family="'Noto Sans'" font-size="7.0556px" font-weight="bold" stroke-width=".52917" style="font-feature-settings:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-variant-numeric:normal">RP-F</tspan></text>
+  </g>
+ </g>
+</svg>
