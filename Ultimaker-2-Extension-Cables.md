@@ -14,7 +14,9 @@
 | **J26** |**EXP3**   |  1x3  | +5V   | GND   | PB7   |       |       |       |       |       |
 ||||||||||||
 
-
+# Ultimaker Main Board
+![](UltimakerMainBoard.pdf)
+# Adafruit FTDI Friend
 ![Adafruit FTDI Friend](jpg/ftdifriend.jpg)
 
 
