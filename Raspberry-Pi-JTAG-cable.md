@@ -5,7 +5,7 @@ Reference: https://sysprogs.com/VisualKernel/tutorials/raspberry/jtagsetup/
 From https://www.olimex.com/Products/ARM/JTAG/_resources/ARM-USB-TINY_and_TINY_H_manual.pdf
 
 | PIN# | Signal  | Signal | Pin# |
-| ---: | :---    | :---   | ---: |
+| ---: | :---    | :---   | :--- |
 |    1 | VREF    | VREF   |    2 |
 |    3 | TTRST_N | GND    |    4 |
 |    5 | TTDI    | GND    |    6 |
@@ -23,8 +23,8 @@ pin 19 of the connector.
 
 ## Raspberry Pi GPIO Header
 
-| PIN# | Signal         | Signal         | Pin #|
-| ---: | :---           | :---           | ---: |
+| PIN# | Signal         | Signal         | PIN# |
+| ---: | :---           | :---           | :--- |
 |    1 | 3V3            | 5V             |    2 |
 |    3 | GPIO2 _SDA_    | 5V             |    4 |
 |    5 | GPIO3 _SCL_    | GND            |    6 |
@@ -45,3 +45,48 @@ pin 19 of the connector.
 |   35 | GPIO19 _MISO1_ | GPIO16         |   36 |
 |   37 | GPIO26         | GPIO20 _MOSI1_ |   38 |
 |   39 | GND            | GPIO21 _SCLK1_ |   40 |
+
+## Raspberry Pi JTAG adaptor
+
+| RPi# | RPI Signal     | JTAG Signal |      |
+| ---: | :---           | :---        | :--- |
+|    1 | 3V3            | VREF        |    1 |
+|    2 |                |             |      |
+|    3 |                |             |      |
+|    4 |                | VREF        |      |
+|    5 |                |             |      |
+|    6 | GND            | GND         |    4 |
+|    7 | GPIO4          | TDI         |    5 |
+|    8 | TXD            |             |      | RXD |
+|    9 | GND            | GND         |    6 |
+|   10 | RXD            |             |      | TXD |
+|   11 |                |             |      |
+|   12 |                |             |      |
+|   13 | GPIO27         | TMS         |    7 |
+|   14 | GND            | GND         |    8 |
+|   15 | GPIO22         | #TRST       |    3 |
+|   16 | GPIO23         | RTCK        |   11 |
+|   17 | 3V3            | VREF        |    2 |
+|   18 | GPIO24         | TDO         |   13 |
+|   19 |                |             |      |
+|   20 | GND            | GND         |   10 |
+|   21 |                |             |      |
+|   22 | GPIO25         | TCK         |    9 |
+|   23 |                |             |      |
+|   24 |                |             |      |
+|   25 | GND            | GND         |   12 |
+|   26 |                |             |      |
+|   27 |                |             |      |
+|   28 |                |             |      |
+|   29 |                |             |      |
+|   30 | GND            | GND         |   14 |
+|   31 |                |             |      |
+|   32 |                |             |      |
+|   33 |                |             |      |
+|   34 | GND            | GND         |   16 |
+|   35 |                |             |      |
+|   36 |                |             |      |
+|   37 |                |             |      |
+|   38 |                |             |      |
+|   39 | GND            | GND         |   18 |
+|   40 |                |             |      |
