@@ -1,3 +1,5 @@
+# Pinouts
+
 | J       | Name      | Size  | 1     | 2     | 3     | 4     | 5     | 6     | 7     | 8     |
 | :---:   | :---:     | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 ||||||||||||
@@ -15,7 +17,7 @@
 ||||||||||||
 
 # Ultimaker Main Board
-![](UltimakerMainBoard.pdf)
+[Main board](UltimakerMainBoard.pdf)
 # Adafruit FTDI Friend
 ![Adafruit FTDI Friend](jpg/ftdifriend.jpg)
 
