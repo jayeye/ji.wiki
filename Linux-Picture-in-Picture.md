@@ -26,6 +26,11 @@ I needed a picture-in-picture camera feed, the main picture pointing at my (pape
 * Restart the browser and go to whatever videoconferencing site you are using. Select the dummy camera from the camera selection settings.
 * Profit!
 
+This is what it looks on the other side:
 [[png/pip.png]]
-[[jpg/thread.jpg]]
+
+For the main camera, I used a cheap ELP USB camera I had lying around, mounted on a [coolant pipe](https://www.amazon.com/gp/product/B008O14864):
 [[jpg/elpcam.jpg]]
+
+Which, in turn, is mounted on something I 3D-printed a long time ago:
+[[jpg/thread.jpg]]
