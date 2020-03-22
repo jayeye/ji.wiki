@@ -27,6 +27,7 @@ I needed a picture-in-picture camera feed, the main picture pointing at my (pape
 * Profit!
 
 This is what it looks on the other side:
+
 [[png/pip.png]]
 
 For the main camera, I used a cheap ELP USB camera I had lying around, mounted on a [coolant pipe](https://www.amazon.com/gp/product/B008O14864):
