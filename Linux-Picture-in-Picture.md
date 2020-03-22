@@ -8,8 +8,8 @@ I needed a picture-in-picture camera feed, the outer picture pointing at my (pap
 * As you:
  
       ffmpeg \
-        -f v4l2 -c:v mjpeg -video_size 320x240 -i /dev/video1 \
-        -f v4l2 -c:v mjpeg -video_size 1920x1080 -i /dev/video0 \
+        -f v4l2 -c:v mjpeg -fflags nobuffer -fflags flush_packets -video_size 320x240 -i /dev/video1 \
+        -f v4l2 -c:v mjpeg -fflags nobuffer -fflags flush_packets -video_size 1920x1080 -i /dev/video0 \
         -filter_complex \
           "nullsrc=size=1920x1080 [bg];
            [0:v] setpts=PTS-STARTPTS [pip];
