@@ -25,3 +25,5 @@ I needed a picture-in-picture camera feed, the main picture pointing at my (pape
   
 * Restart the browser and go to whatever videoconferencing site you are using. Select the dummy camera from the camera selection settings.
 * Profit!
+
+[[png/pip.png]]
