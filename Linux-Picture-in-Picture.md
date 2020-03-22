@@ -27,5 +27,5 @@ I needed a picture-in-picture camera feed, the main picture pointing at my (pape
 * Profit!
 
 [[png/pip.png]]
-[[jpg/thread.png]]
-[[jpg/elpcam.png]]
+[[jpg/thread.jpg]]
+[[jpg/elpcam.jpg]]
