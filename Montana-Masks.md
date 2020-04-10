@@ -14,7 +14,7 @@ just use shoelaces.
 
 Some masks here:
 
-[[jpg/masks.jpg]]
+[[jpg/masks1.jpg]]
 
 PLA (red and purple), Nylon6,6 (white), ABS (cream). The Nylon is a
 bit more flexible than either the PLA or the ABS, but I don't think
