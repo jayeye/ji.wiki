@@ -1,11 +1,30 @@
-# Montana Masks, take 1:
+_I shall be updating this entry as I gain more experience with the process._
 
-This is work in progress. I shall be updating this entry as I gain
-more experience with the process.
+I have a 3d printer at home. I have been printing masks for people who do not already have access to _proper_ PPE. 
 
-[Montana Masks](https://www.makethemasks.com/)
+# NOTE WELL:
+## A mask is not an amulet!
+
+## It does not magically protect you!
+
+## No mask is 100% effective.
+
+Even "real" masks are not 100% effective (that "N95" designation? It means it removes 95% of particles of certain size, which means that 5% still get through.) The mask just moves the odds slightly in your favor; most important, it protects others from you if you are asymptomatic. 
+
+## Stay home unless you absolutely have to go out. 
+
+
+# Montana Masks, take 2:
+
+Read this first: [Montana Masks](https://www.makethemasks.com/)
+
+This is the best set of assembly instructions I have found; 
 
 [Assembly Process](https://www.youtube.com/watch?v=FZG0-jWuxaA)
+
+Links copied from that YouTube page:
+
+https://docs.google.com/document/u/0/d/1usyf8_DE6BFCScqwXHLpOabxP60QG1FVnAeDbQZMuwo/mobilebasic
 
 Here are some I have alread printed. Most have the z axis scaled at 110% (I have a [big nose](https://www.youtube.com/watch?v=ToYt5SgGDgI)).
 
@@ -37,4 +56,4 @@ of making it last longer. I am still waiting for Amazon to deliver the
 EDPM weather stripping to use as sealing gasket.
 
 
-**Remember that a mask is not an amulet! It does not magically protect you! Stay home unless you absolutely have to go out**. The mask just moves the odds slightly in your favor; most important, it protects others from you if you are asymptomatic.
+
