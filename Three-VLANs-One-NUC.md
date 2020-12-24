@@ -1,7 +1,7 @@
 Small-footprint devices such as an Intel NUC are attractive to use as
 residential gateways ("home routers"), but are hindered by their lack of
 multiple Ethernet interfaces. I have found USB-attached interfaces to be
-hideously unreliable, and that's not what you want in a machine that should stay up without adult supervision. 
+hideously unreliable, and that's not what you want in a machine that should stay up without adult supervision.
 
 The solution is to use a managed switch, such as the Netgear GS105E or GS108E
 (they are both around $40), or any switch which supports multiple VLANs.  One
@@ -16,8 +16,8 @@ modem, and the remaining six for your internal network.
 
 1. From the VLAN menu, enable 802.1q vlans and select the advanced configuration.
 
-2. Select **Port PVID** and edit the settings to reflect the desired port-based VLAN ID: 
-[[png/portpvid.png]] 
+2. Select **Port PVID** and edit the settings to reflect the desired port-based VLAN ID:
+[[png/portpvid.png]]
 
 3. Select **VLAN Configuration** and set things to conform to step 2, and also put port 1 in all VLANs:
  [[png/vlanconfiguration.png]]
@@ -25,7 +25,13 @@ modem, and the remaining six for your internal network.
 4. Select **VLAN Membership** and mark the ports for each VLAN. In this example, ports 3 and 4 are Untagged members of VLAN 3, ports 5-8 are Untagged members of VLAN 5.
  [[png/vlan1membership.png]]
  [[png/vlan3membership.png]]
- [[png/vlan5membership.png]] 
+ [[png/vlan5membership.png]]
+
+## Using `systemd-networkd`
+
+
+
+## Using `ifupdown`
 
 Back on the NUC, running Ubuntu Server 16.04 LTS
 
@@ -37,14 +43,14 @@ then edit `/etc/network/interfaces` to look vaguely like this:
 
     # This file describes the network interfaces available on your system
     # and how to activate them. For more information, see interfaces(5).
-    
+
     source /etc/network/interfaces.d/*
-    
+
     # The loopback network interface
     auto lo
     iface lo inet loopback
       up ip route add blackhole 169.254.169.254
-    
+
     # The primary network interface
     # Connect this to the trunking port of the switch and give it
     # a static address that will allow it to connect to the switch.
@@ -57,7 +63,7 @@ then edit `/etc/network/interfaces` to look vaguely like this:
       up vconfig add eno1 3  # this connects to the internal network
       up vconfig add eno1 5  # this connects to the cable modem
       down vconfig rem eno1.3
-      down vconfig rem eno1.5  
+      down vconfig rem eno1.5
 
     auto eno1.3
     iface eno1.3 inet static
@@ -72,4 +78,3 @@ then edit `/etc/network/interfaces` to look vaguely like this:
       up iptables -A INPUT -i eno1.5 -p udp --sport 1194 --dport 25005    -j ACCEPT
       up iptables -A INPUT -i eno1.5                                      -j DROP
       down iptables --flush
-
